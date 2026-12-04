@@ -21,4 +21,4 @@ Sunday, 6 December 2026 · Muhurtham 11:30 AM – 12:30 PM · Windsor Castle Con
 - `music.mp3` — the couple's song
 
 ## Deploy
-Hosted on GitHub Pages: https://kasinathkr05.github.io/indrajith-nithya/ (push to `main` to update).
+Hosted on GitHub Pages: https://indrajith-nithya.github.io/ (push to `main` to update).
