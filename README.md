@@ -5,7 +5,6 @@ Sunday, 6 December 2026 · Muhurtham 11:30 AM – 12:30 PM · Windsor Castle Con
 
 ## Features
 - Background song (`music.mp3`, loops) starts when the invitation is opened, with a play/pause button
-- Bougainvillea flower bunches on the doors, the photo arch, the invitation card, portraits and closing, plus falling pink bracts
 - Velvet doors intro with a gold wax-seal monogram; tap "Open Invitation" and the doors part
 - Hero: groom and bride names in gold foil script around an arched, cross-fading photo window
 - The full Malayalam invitation (as on the printed card) on an ivory card with gold frames

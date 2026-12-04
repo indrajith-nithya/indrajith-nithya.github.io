@@ -285,7 +285,7 @@
   .card-link p{margin-top:20px;font-style:italic;color:var(--muted);font-size:1.1rem}
 
   /* =============== CLOSING / FOOTER =============== */
-  .closing{background:radial-gradient(80% 60% at 50% 30%,#4a131d,#1a080c 70%);color:var(--champ);text-align:center;padding:160px 20px 70px;overflow:hidden}
+  .closing{background:radial-gradient(80% 60% at 50% 30%,#4a131d,#1a080c 70%);color:var(--champ);text-align:center;padding:110px 20px 70px;overflow:hidden}
   .closing .thanks{font-family:var(--script);font-size:clamp(3rem,11vw,5rem);line-height:1.1}
   .closing p{font-size:1.25rem;font-style:italic;color:rgba(246,234,210,.8);max-width:560px;margin:14px auto 0}
   .closing .names{margin-top:30px;font-family:var(--caps);letter-spacing:.4em;color:var(--gold);font-size:.85rem}
@@ -314,29 +314,6 @@
   .fab a{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:rgba(26,11,14,.82);backdrop-filter:blur(8px);border:1px solid rgba(201,164,92,.6);color:var(--gold-2);box-shadow:0 10px 30px rgba(0,0,0,.35)}
   .fab svg{width:20px;height:20px}
 
-  /* ---------- bougainvillea ---------- */
-  .cl{position:absolute;pointer-events:none;z-index:4;overflow:visible;filter:drop-shadow(0 8px 14px rgba(40,6,20,.35))}
-  .cl.sway{animation:sway 6s ease-in-out infinite;transform-origin:20% 10%}
-  .cl.sway.r{animation-name:swayR;transform-origin:80% 10%}
-  @keyframes sway{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2.5deg)}}
-  @keyframes swayR{0%,100%{transform:scaleX(-1) rotate(-2deg)}50%{transform:scaleX(-1) rotate(2.5deg)}}
-  .flip{transform:scaleX(-1)}
-  .arch-wrap .cl.tl{left:-30%;top:-8%;width:80%}
-  .arch-wrap .cl.tr{right:-30%;top:-3%;width:70%}
-  .arch-wrap .cl.bl{left:-24%;bottom:-8%;width:56%;transform:rotate(-20deg)}
-  .panel .cl{width:min(300px,60vw)}
-  .panel.l .cl{top:-20px;left:-30px}
-  .panel.r .cl{bottom:-30px;right:-30px;transform:rotate(180deg)}
-  .card .cl.tl{top:-52px;left:-44px;width:min(170px,40vw)}
-  .card .cl.br{bottom:-52px;right:-44px;width:min(170px,40vw);transform:rotate(180deg)}
-  .portrait .cl{top:-34px;right:-54px;width:140px}
-  .person:nth-child(2) .portrait .cl{right:auto;left:-54px;transform:scaleX(-1)}
-  .closing .cl.tl{top:-20px;left:-40px;width:min(260px,55vw)}
-  .closing .cl.tr{top:-20px;right:-40px;width:min(260px,55vw);transform:scaleX(-1)}
-  .divider .bl{width:38px;height:38px}
-  .card{overflow:visible}
-  .invite .card{margin-top:30px;margin-bottom:30px}
-
   /* ---------- music ---------- */
   .music{position:fixed;top:calc(14px + env(safe-area-inset-top));right:max(14px,env(safe-area-inset-right));z-index:60;width:46px;height:46px;border-radius:50%;
     display:grid;place-items:center;cursor:pointer;background:rgba(26,11,14,.78);backdrop-filter:blur(8px);border:1px solid rgba(201,164,92,.6);color:var(--gold-2);
@@ -354,89 +331,14 @@
 </head>
 <body class="locked">
 
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <defs>
-    <radialGradient id="bract" cx="50%" cy="100%" r="110%">
-      <stop offset="0" stop-color="#fbd3e6"/><stop offset=".35" stop-color="#ee6aac"/><stop offset=".8" stop-color="#d63b8c"/><stop offset="1" stop-color="#b8246f"/>
-    </radialGradient>
-    <radialGradient id="bract2" cx="50%" cy="100%" r="110%">
-      <stop offset="0" stop-color="#fde6f1"/><stop offset=".4" stop-color="#f594c4"/><stop offset="1" stop-color="#e05a9f"/>
-    </radialGradient>
-    <linearGradient id="leafg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7f9e72"/><stop offset="1" stop-color="#3f6143"/></linearGradient>
-    <g id="petal">
-      <path d="M0 0C-14-4-18-20-10-28C-5-33 5-33 10-28C18-20 14-4 0 0Z"/>
-      <path d="M0-2V-26M0-10L-6-17M0-15L6-22M0-19L-4-24" fill="none" stroke="rgba(255,255,255,.4)" stroke-width=".8"/>
-    </g>
-    <g id="floret">
-      <path d="M0-6l1.6 3.4 3.8.4-2.8 2.6.8 3.7L0 2.4l-3.4 1.7.8-3.7-2.8-2.6 3.8-.4z" fill="#fffaf0"/>
-      <circle r="1.3" fill="#f2d36b"/>
-    </g>
-    <symbol id="bloom" viewBox="-34 -34 68 68" overflow="visible">
-      <g fill="url(#bract)" stroke="#a81f66" stroke-width=".5" stroke-opacity=".5">
-        <use href="#petal"/><use href="#petal" transform="rotate(120)"/><use href="#petal" transform="rotate(240)"/>
-      </g>
-      <use href="#floret" transform="translate(0 -2)"/>
-    </symbol>
-    <symbol id="bloom2" viewBox="-34 -34 68 68" overflow="visible">
-      <g fill="url(#bract2)" stroke="#c0367f" stroke-width=".5" stroke-opacity=".4">
-        <use href="#petal"/><use href="#petal" transform="rotate(120)"/><use href="#petal" transform="rotate(240)"/>
-      </g>
-      <use href="#floret" transform="translate(1 -1)"/>
-    </symbol>
-    <symbol id="leaf" viewBox="-10 -26 20 28" overflow="visible">
-      <path d="M0 0C-8-6-8-18 0-25C8-18 8-6 0 0Z" fill="url(#leafg)"/><path d="M0-1V-23" stroke="rgba(255,255,255,.25)" stroke-width=".7"/>
-    </symbol>
-    <symbol id="bunch" viewBox="0 0 220 170" overflow="visible">
-      <path d="M4 20C40 30 70 60 92 92S150 140 214 150M60 54C70 80 64 110 40 140M120 112c20-30 50-48 88-56" fill="none" stroke="#8a6a4a" stroke-width="2.2" stroke-linecap="round" opacity=".85"/>
-      <use href="#leaf" x="20" y="18" width="16" height="30" transform="rotate(-50 28 33)"/>
-      <use href="#leaf" x="140" y="22" width="15" height="28" transform="rotate(40 147 36)"/>
-      <use href="#leaf" x="172" y="104" width="16" height="30" transform="rotate(70 180 119)"/>
-      <use href="#leaf" x="44" y="140" width="15" height="28" transform="rotate(200 51 154)"/>
-      <use href="#leaf" x="96" y="10" width="14" height="26" transform="rotate(-10 103 23)"/>
-      <use href="#leaf" x="196" y="60" width="14" height="26" transform="rotate(80 203 73)"/>
-      <use href="#leaf" x="6" y="80" width="14" height="26" transform="rotate(-80 13 93)"/>
-      <use href="#bloom2" x="10" y="40" width="30" height="30" transform="rotate(-15 25 55)"/>
-      <use href="#bloom2" x="138" y="36" width="28" height="28" transform="rotate(50 152 50)"/>
-      <use href="#bloom2" x="152" y="72" width="26" height="26" transform="rotate(-10 165 85)"/>
-      <use href="#bloom2" x="56" y="104" width="32" height="32" transform="rotate(25 72 120)"/>
-      <use href="#bloom2" x="33.0" y="11.0" width="34" height="34" transform="rotate(-19 50 28)"/>
-      <use href="#bloom" x="106.0" y="12.0" width="32" height="32" transform="rotate(-41 122 28)"/>
-      <use href="#bloom" x="13.0" y="111.0" width="34" height="34" transform="rotate(-10 30 128)"/>
-      <use href="#bloom2" x="67.0" y="127.0" width="30" height="30" transform="rotate(23 82 142)"/>
-      <use href="#bloom" x="133.0" y="101.0" width="34" height="34" transform="rotate(-54 150 118)"/>
-      <use href="#bloom" x="157.0" y="43.0" width="30" height="30" transform="rotate(-51 172 58)"/>
-      <use href="#bloom2" x="122.0" y="68.0" width="40" height="40" transform="rotate(45 142 88)"/>
-      <use href="#bloom" x="80.0" y="76.0" width="40" height="40" transform="rotate(8 100 96)"/>
-      <use href="#bloom" x="26.0" y="54.0" width="40" height="40" transform="rotate(-48 46 74)"/>
-      <use href="#bloom2" x="171.0" y="83.0" width="30" height="30" transform="rotate(-14 186 98)"/>
-      <use href="#bloom" x="-2.0" y="50.0" width="28" height="28" transform="rotate(14 12 64)"/>
-      <use href="#bloom" x="112.0" y="132.0" width="28" height="28" transform="rotate(-53 126 146)"/>
-      <use href="#bloom2" x="52.0" y="22.0" width="36" height="36" transform="rotate(56 70 40)"/>
-      <use href="#bloom" x="147.0" y="127.0" width="26" height="26" transform="rotate(4 160 140)"/>
-      <use href="#bloom" x="193.0" y="108.0" width="24" height="24" transform="rotate(-33 205 120)"/>
-      <use href="#bloom2" x="91.0" y="51.0" width="38" height="38" transform="rotate(-56 110 70)"/>
-      <use href="#bloom" x="16.0" y="8.0" width="24" height="24" transform="rotate(-49 28 20)"/>
-      <use href="#bloom" x="70.0" y="100.0" width="36" height="36" transform="rotate(-5 88 118)"/>
-      <use href="#bloom" x="37" y="37" width="46" height="46" transform="rotate(10 60 60)"/>
-      <use href="#bloom" x="75" y="25" width="40" height="40" transform="rotate(-20 95 45)"/>
-      <use href="#bloom" x="21" y="76" width="38" height="38" transform="rotate(40 40 95)"/>
-      <use href="#bloom" x="63" y="63" width="44" height="44" transform="rotate(70 85 85)"/>
-      <use href="#bloom" x="107" y="52" width="36" height="36" transform="rotate(15 125 70)"/>
-      <use href="#bloom2" x="115" y="90" width="30" height="30" transform="rotate(-30 130 105)"/>
-      <use href="#bloom" x="97" y="112" width="26" height="26" transform="rotate(10 110 125)"/>
-      <use href="#bloom" x="3" y="103" width="24" height="24" transform="rotate(30 15 115)"/>
-      <use href="#bloom" x="180" y="130" width="24" height="24" transform="rotate(5 192 142)"/>
-    </symbol>
-  </defs>
-</svg>
 <canvas id="dust" aria-hidden="true"></canvas>
 <audio id="bgm" src="music.mp3" loop preload="auto"></audio>
 <button class="music" id="musicBtn" aria-label="Pause music"><span class="bars"><i></i><i></i><i></i><i></i></span></button>
 
 <!-- ================= INTRO ================= -->
 <div id="intro" role="dialog" aria-label="Open the invitation">
-  <div class="panel l"><svg class="cl" viewBox="0 0 220 170" aria-hidden="true"><use href="#bunch"/></svg></div>
-  <div class="panel r"><svg class="cl" viewBox="0 0 220 170" aria-hidden="true"><use href="#bunch"/></svg></div>
+  <div class="panel l"></div>
+  <div class="panel r"></div>
   <div class="intro-inner">
     <span class="eyebrow">Together with their families</span>
     <div class="seal" aria-hidden="true">
@@ -481,9 +383,6 @@
 
     <div class="arch-wrap reveal d1">
       <svg class="arch-orn" viewBox="0 0 90 40" fill="none" stroke="currentColor" stroke-width="1"><path d="M45 4c-6 10-18 14-30 12M45 4c6 10 18 14 30 12M2 22c14 4 30 0 43-12 13 12 29 16 43 12"/><circle cx="45" cy="4" r="2.6" fill="currentColor"/><path d="M45 14l3 6-3 6-3-6z" fill="currentColor"/></svg>
-      <svg class="cl tl sway" viewBox="0 0 220 170" aria-hidden="true"><use href="#bunch"/></svg>
-      <svg class="cl tr sway r" viewBox="0 0 220 170" aria-hidden="true"><use href="#bunch"/></svg>
-      <svg class="cl bl" viewBox="0 0 220 170" aria-hidden="true"><use href="#bunch"/></svg>
       <div class="arch-frame two"></div>
       <div class="arch-frame"></div>
       <div class="arch" id="slides">
@@ -519,12 +418,10 @@
   <div class="center reveal">
     <span class="eyebrow" style="color:var(--gold-3)">The Invitation</span>
     <h2 class="h2" style="color:var(--wine);margin-top:12px">With <em>joy</em> in our hearts</h2>
-    <div class="divider"><svg class="bl" viewBox="0 0 38 38"><use href="#bloom" width="38" height="38"/></svg></div>
+    <div class="divider"><svg viewBox="0 0 26 26" fill="currentColor"><path d="M13 2l2.6 8.4L24 13l-8.4 2.6L13 24l-2.6-8.4L2 13l8.4-2.6z"/></svg></div>
   </div>
 
   <div class="card reveal d1">
-    <svg class="cl tl" viewBox="0 0 220 170" aria-hidden="true"><use href="#bunch"/></svg>
-    <svg class="cl br" viewBox="0 0 220 170" aria-hidden="true"><use href="#bunch"/></svg>
     <div class="m-line">മാന്യമിത്രമേ</div>
     <div class="m-line">ഞങ്ങളുടെ മകൻ</div>
     <div class="m-name">ഇന്ദ്രജിത്ത് എസ്.</div>
@@ -559,7 +456,7 @@
     </div>
     <div class="couple-grid" style="position:relative">
       <div class="person reveal">
-        <div class="portrait"><svg class="cl" viewBox="0 0 220 170" aria-hidden="true"><use href="#bunch"/></svg><div class="ring"></div><div class="ph" role="img" aria-label="Indrajith" style="--bp:29% 40%"></div></div>
+        <div class="portrait"><div class="ring"></div><div class="ph" role="img" aria-label="Indrajith" style="--bp:29% 40%"></div></div>
         <div class="role">The Groom</div>
         <h3 class="foil">Indrajith</h3>
         <div class="full">INDRAJITH S.</div>
@@ -567,7 +464,7 @@
         <p class="parents">Son of<br><b>M.P. Santhosh Kumar</b><br>&amp; <b>Bindu Santhosh Kumar</b><small>Eeshwarakripa, Velur, Kottayam</small></p>
       </div>
       <div class="person reveal d2">
-        <div class="portrait"><svg class="cl" viewBox="0 0 220 170" aria-hidden="true"><use href="#bunch"/></svg><div class="ring"></div><div class="ph" role="img" aria-label="Nithya" style="--bp:77% 44%"></div></div>
+        <div class="portrait"><div class="ring"></div><div class="ph" role="img" aria-label="Nithya" style="--bp:77% 44%"></div></div>
         <div class="role">The Bride</div>
         <h3 class="foil">Nithya</h3>
         <div class="full">NITHYA B. DAS</div>
@@ -611,7 +508,7 @@
     <div class="center reveal">
       <span class="eyebrow" style="color:var(--gold-3)">Moments</span>
       <h2 class="h2" style="margin-top:12px">A glimpse of <em>us</em></h2>
-      <div class="divider"><svg class="bl" viewBox="0 0 38 38"><use href="#bloom" width="38" height="38"/></svg></div>
+      <div class="divider"><svg viewBox="0 0 26 26" fill="currentColor"><path d="M13 2l2.6 8.4L24 13l-8.4 2.6L13 24l-2.6-8.4L2 13l8.4-2.6z"/></svg></div>
     </div>
     <div class="g-grid" id="gGrid">
       <div class="g-item a reveal"><img src="images/photo-3.jpg" alt="Indrajith and Nithya at the carved door" loading="lazy"></div>
@@ -630,7 +527,7 @@
     <div class="center reveal">
       <span class="eyebrow">The Venue</span>
       <h2 class="h2" style="margin-top:12px">Where we say <em>“forever”</em></h2>
-      <div class="divider"><svg class="bl" viewBox="0 0 38 38"><use href="#bloom" width="38" height="38"/></svg></div>
+      <div class="divider"><svg viewBox="0 0 26 26" fill="currentColor"><path d="M13 2l2.6 8.4L24 13l-8.4 2.6L13 24l-2.6-8.4L2 13l8.4-2.6z"/></svg></div>
     </div>
     <div class="venue-grid">
       <div class="venue-info reveal">
@@ -660,7 +557,7 @@
     <div class="reveal">
       <span class="eyebrow" style="color:var(--gold-3)">Invited by</span>
       <h2 class="h2" style="margin-top:12px">With <em>love</em> &amp; blessings</h2>
-      <div class="divider"><svg class="bl" viewBox="0 0 38 38"><use href="#bloom" width="38" height="38"/></svg></div>
+      <div class="divider"><svg viewBox="0 0 26 26" fill="currentColor"><path d="M13 2l2.6 8.4L24 13l-8.4 2.6L13 24l-2.6-8.4L2 13l8.4-2.6z"/></svg></div>
     </div>
     <div class="host-grid">
       <div class="host reveal">
@@ -701,8 +598,6 @@
 
 <!-- ================= CLOSING ================= -->
 <section class="closing">
-  <svg class="cl tl" viewBox="0 0 220 170" aria-hidden="true"><use href="#bunch"/></svg>
-  <svg class="cl tr" viewBox="0 0 220 170" aria-hidden="true"><use href="#bunch"/></svg>
   <div class="reveal">
     <div class="thanks foil">Thank you</div>
     <p>Your presence and blessings will make our day complete. We look forward to celebrating with you.</p>
@@ -857,31 +752,8 @@
   size(); addEventListener('resize', size);
   const N = innerWidth < 700 ? 28 : 50;
   for (let i=0;i<N;i++) P.push({x:Math.random(), y:Math.random(), r:Math.random()*1.6+.4, vy:Math.random()*.00025+.00008, vx:(Math.random()-.5)*.0002, t:Math.random()*6.28});
-  const PC = ['#e8559f','#d63f8c','#f28cc0','#c9307d','#f07ab4'];
-  const PN = innerWidth < 700 ? 12 : 20, F = [];
-  function newPetal(top){ return {x:Math.random(), y: top ? -0.05 - Math.random()*.3 : Math.random(), s:(Math.random()*.6+.6), vy:Math.random()*.0009+.0006,
-    sw:Math.random()*.0008+.0003, ph:Math.random()*6.28, rot:Math.random()*6.28, vr:(Math.random()-.5)*.04, fl:Math.random()*6.28, vf:Math.random()*.05+.02,
-    c:PC[(Math.random()*PC.length)|0]}; }
-  for (let i=0;i<PN;i++) F.push(newPetal(false));
-  function petal(p){
-    const sz = 9*p.s*dpr;
-    cx.save(); cx.translate(p.x*W, p.y*H); cx.rotate(p.rot); cx.scale(Math.cos(p.fl)*.9+.1, 1);
-    cx.beginPath(); cx.moveTo(0, sz);
-    cx.bezierCurveTo(-sz*1.1, sz*.4, -sz*1.3, -sz*.9, -sz*.5, -sz*1.3);
-    cx.bezierCurveTo(-sz*.2, -sz*1.5, sz*.2, -sz*1.5, sz*.5, -sz*1.3);
-    cx.bezierCurveTo(sz*1.3, -sz*.9, sz*1.1, sz*.4, 0, sz);
-    cx.fillStyle = p.c; cx.globalAlpha = .85; cx.fill();
-    cx.strokeStyle = 'rgba(255,255,255,.35)'; cx.lineWidth = .7*dpr; cx.beginPath(); cx.moveTo(0, sz*.8); cx.lineTo(0, -sz*1.1); cx.stroke();
-    cx.restore();
-  }
   function draw(){
     cx.clearRect(0,0,W,H);
-    for (const p of F){
-      p.y += p.vy; p.ph += .02; p.x += Math.sin(p.ph)*p.sw; p.rot += p.vr; p.fl += p.vf;
-      if (p.y > 1.05) Object.assign(p, newPetal(true));
-      petal(p);
-    }
-    cx.globalAlpha = 1;
     for (const p of P){
       p.y -= p.vy; p.x += p.vx; p.t += .02;
       if (p.y < -.02){ p.y = 1.02; p.x = Math.random(); }
